@@ -31,14 +31,15 @@ My work and interests currently sit around:
 ---
 ## Featured Work
 
-Most of my data and machine learning work is organized inside the [projects repository](https://github.com/CtglzzML/projects).
+Some of my main data and machine learning projects are organized inside the [projects repository](https://github.com/CtglzzML/projects).
 
-Highlighted work includes:
-- **Salary Prediction in Norway** — end-to-end machine learning workflow using real survey data, including EDA, preprocessing, regression models, and hyperparameter tuning.
-- **Water Quality Prediction** — classification and regression project using Random Forest and Gradient Boosting, with preprocessing, tuning, and overfitting analysis.
-- **Song Popularity ML Analysis** — regression and classification study comparing multiple models and optimizing Random Forest with GridSearchCV.
-- **Student Performance Analysis** — comparison of regression and classification models to analyze and predict student outcomes.
-- **Clean Cafe Sales** — data cleaning project focused on handling messy real-world records, inconsistent values, and feature creation.
+Highlighted work:
+- [Salary Prediction in Norway](https://github.com/CtglzzML/projects/tree/main/salary-prediction-norway) — end-to-end ML workflow using real survey data, including EDA, preprocessing, regression models, and hyperparameter tuning.
+- [Water Quality Prediction](https://github.com/CtglzzML/projects/tree/main/water-quality-prediction) — classification and regression project using Random Forest and Gradient Boosting, with preprocessing, tuning, and overfitting analysis.
+- [Song Popularity ML Analysis](https://github.com/CtglzzML/projects/tree/main/song-popularity-ml-analysis) — regression and classification study comparing multiple models and optimizing Random Forest with GridSearchCV.
+- [Student Performance Analysis](https://github.com/CtglzzML/projects/tree/main/student-performance-analysis) — comparison of regression and classification models to analyze and predict student outcomes.
+- [Clean Cafe Sales](https://github.com/CtglzzML/projects/tree/main/clean-cafe-sales) — data cleaning project focused on handling messy records, inconsistent values, and feature creation.
+
 ---
 
 ## Stack
