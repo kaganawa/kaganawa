@@ -72,49 +72,6 @@ I’m especially interested in building practical projects in:
 
 ---
 
-## Featured Work
-
-Here are some of the repositories that best represent what I’m building:
-
-### [video-game-sales-analysis](https://github.com/CtglzzML/video-game-sales-analysis)
-Exploratory data analysis project focused on extracting insights from video game sales data using Python.
-
-### [in-Voice-project](https://github.com/CtglzzML/in-Voice-project)
-Collaborative web application focused on invoice creation, combining UI work, structure, and product thinking.
-
-### [aware-app](https://github.com/CtglzzML/aware-app)
-Practical project combining development and product-oriented thinking.
-
-### [schultz-studios](https://github.com/CtglzzML/schultz-studios)
-Creative and technical website project focused on design, structure, and presentation.
-
-> I’m currently improving my GitHub to make my projects cleaner, more structured, and easier to explore.
-
----
-
-## Experience
-
-### GenAI Data Evaluator — TELUS Digital AI Data Solutions
-Worked on AI-related evaluation workflows, data quality improvement, and structured review of model outputs.
-
-### Freelance Data Evaluator — Acolad
-Contributed to data quality, annotation, and linguistic evaluation projects supporting machine learning systems.
-
-### Owner & Co-Founder — Red Shoe Movers AS
-Managed website development, SEO, customer communication, scheduling, and business operations.
-
----
-
-## Education
-
-### BSc (Hons) in Modern Computer Science — OPIT
-Relevant areas: algorithms, data structures, C++, C, networking, operating systems, web development
-
-### Professional Degree in Applied Machine Learning — Noroff
-Focus: Python, preprocessing, feature engineering, model training, evaluation, visualization, deployment
-
----
-
 ## GitHub Stats
 
 <p align="center">
