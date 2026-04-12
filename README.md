@@ -1,90 +1,53 @@
-<h1 align="center">Hola! I'm Carlos</h1>
+<h1 align="center">Carlos Torres</h1>
 
 <p align="center">
-  <b>Computer Science student and Applied Machine Learning graduate</b>
+  <sub>Computer Science student and Applied Machine Learning graduate</sub>
 </p>
 
 <p align="center">
-  Oslo, Norway • Data • AI • Analytics • Practical Software Projects
+  <sub>Oslo, Norway · Data · AI · Analytics · Software</sub>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/carlostglzz/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:charlytowers11@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/CtglzzML">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/carlostglzz/">LinkedIn</a> ·
+  <a href="mailto:charlytowers11@gmail.com">Email</a> ·
+  <a href="https://github.com/CtglzzML">GitHub</a>
 </p>
 
 ---
 
-## About Me
+## About
 
-I’m a junior technical profile with hands-on experience in **Python**, **data preprocessing**, **visualization**, and **machine learning workflows**.
+I’m a junior technical profile with hands-on experience in Python, data preprocessing, visualization, and machine learning workflows.
 
-I’m currently studying **BSc (Hons) in Modern Computer Science at OPIT**, after completing a **Professional Degree in Applied Machine Learning at Noroff**.
+Currently studying **BSc (Hons) in Modern Computer Science at OPIT**, after completing a **Professional Degree in Applied Machine Learning at Noroff**.
 
-My background combines:
-- **data and machine learning**
-- **AI data evaluation**
-- **technical problem-solving**
-- **digital operations and website management**
-
-I’m especially interested in building practical projects in:
-- Data Analytics
-- Applied Machine Learning
-- AI-related workflows
-- Python development
-- Software and web-based products
+My work and interests currently sit around:
+- data and machine learning
+- AI data evaluation
+- technical problem-solving
+- digital operations and website management
+- practical software projects
 
 ---
 
-## Tech Stack
+## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,sql,c,cpp,bash,html,css,js,git,docker,vscode,pycharm" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,bash,html,css,js,git,docker,vscode,pycharm" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data%20Preprocessing-3776AB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Feature%20Engineering-1F6FEB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Model%20Evaluation-FFB000?style=flat-square" />
-  <img src="https://img.shields.io/badge/Data%20Visualization-00A2FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/SEO-34A853?style=flat-square" />
-  <img src="https://img.shields.io/badge/Website%20Management-6E40C9?style=flat-square" />
+  <sub>Pandas · NumPy · scikit-learn · SQL · Data Preprocessing · Feature Engineering · Model Evaluation · Data Visualization · SEO · Website Management</sub>
 </p>
 
 ---
 
 ## Current Focus
 
-- Strengthening my foundations in **algorithms, data structures, and systems**
-- Building cleaner and better-documented **technical projects**
-- Growing through practical work in **data, AI, and software**
+- Strengthening my foundations in algorithms, data structures, and systems
+- Building cleaner and better-documented technical projects
+- Growing through practical work in data, AI, and software
 - Turning learning into projects that are useful, structured, and presentable
 
 ---
-
-## GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CtglzzML&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CtglzzML&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## Contact
-
-<p align="center">
-  <a href="mailto:charlytowers11@gmail.com">charlytowers11@gmail.com</a> •
-  <a href="https://www.linkedin.com/in/carlostglzz/">LinkedIn</a> •
-  <a href="https://github.com/CtglzzML">GitHub</a>
-</p>
