@@ -26,7 +26,7 @@ My work and interests currently sit around:
 - AI data evaluation
 - technical problem-solving
 - digital operations and website management
-- practical software projects
+- practical software projects (in schultz' studios)
 
 ---
 
