@@ -33,7 +33,7 @@ My work and interests currently sit around:
 
 Some of my main data and machine learning projects are organized inside the [projects repository](https://github.com/CtglzzML/projects).
 
-Highlighted work:
+Highlighted work (For easier browsing, I recommend opening each project in a new tab):
 - [Salary Prediction in Norway](https://github.com/CtglzzML/projects/tree/main/salary-prediction-norway) — end-to-end ML workflow using real survey data, including EDA, preprocessing, regression models, and hyperparameter tuning.
 - [Water Quality Prediction](https://github.com/CtglzzML/projects/tree/main/water-quality-prediction) — classification and regression project using Random Forest and Gradient Boosting, with preprocessing, tuning, and overfitting analysis.
 - [Song Popularity ML Analysis](https://github.com/CtglzzML/projects/tree/main/song-popularity-ml-analysis) — regression and classification study comparing multiple models and optimizing Random Forest with GridSearchCV.
