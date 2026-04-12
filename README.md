@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Carlos Torres 👋</h1>
+<h1 align="center">Hola! I'm Carlos 👋</h1>
 
 <h3 align="center">Computer Science student and Applied Machine Learning graduate</h3>
 
