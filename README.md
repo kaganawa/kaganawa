@@ -29,6 +29,17 @@ My work and interests currently sit around:
 - practical software projects (in Schultz' Studios)
 
 ---
+## Featured Work
+
+Most of my data and machine learning work is organized inside the [projects repository](https://github.com/CtglzzML/projects).
+
+Highlighted work includes:
+- **Salary Prediction in Norway** — end-to-end machine learning workflow using real survey data, including EDA, preprocessing, regression models, and hyperparameter tuning.
+- **Water Quality Prediction** — classification and regression project using Random Forest and Gradient Boosting, with preprocessing, tuning, and overfitting analysis.
+- **Song Popularity ML Analysis** — regression and classification study comparing multiple models and optimizing Random Forest with GridSearchCV.
+- **Student Performance Analysis** — comparison of regression and classification models to analyze and predict student outcomes.
+- **Clean Cafe Sales** — data cleaning project focused on handling messy real-world records, inconsistent values, and feature creation.
+---
 
 ## Stack
 
