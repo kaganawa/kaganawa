@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/carlostglzz/">LinkedIn</a> ·
-  <a href="mailto:charlytowers11@gmail.com">Email</a>
+  <a href="mailto:carlostorres.dev@gmail.com">Email</a>
 </p>
 
 ---
