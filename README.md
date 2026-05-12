@@ -17,16 +17,16 @@
 
 ## About
 
-I’m a junior technical profile with hands-on experience in Python, data preprocessing, visualization, and machine learning workflows.
+I’m a junior technical profile with focus on data science, machine learning and software development.
 
 Currently studying **BSc (Hons) in Modern Computer Science at OPIT**, after completing a **Professional Degree in Applied Machine Learning at Noroff**.
 
-My work and interests currently sit around:
+My work and interests are:
 - data and machine learning
 - AI data evaluation
+- software development
 - technical problem-solving
 - digital operations and website management
-- practical software projects (in Schultz' Studios)
 
 ---
 ## Featured Work
