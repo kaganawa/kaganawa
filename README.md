@@ -2,7 +2,7 @@
 <h1 align="center">kaganawa</h1>
 
 <p align="center">
-  <i>Always learning. Always building.</i>
+  <i>もしすべてうまくいったら？</i>
 </p>
 
 ---
