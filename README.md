@@ -39,5 +39,5 @@ Artificial intelligence, software engineering, and building meaningful digital p
 ---
 
 <p align="center">
-  <sub>Inspired by curiosity. Driven by craftsmanship.</sub>
+  <sub>kaganawa <3</sub>
 </p>
