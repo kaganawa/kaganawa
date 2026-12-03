@@ -11,9 +11,7 @@
 
 Applied Machine Learning graduate and Computer Science student.
 
-Interested in artificial intelligence, software engineering, and building meaningful digital products.
-
-I believe in curiosity, simplicity, and attention to detail.
+Artificial intelligence, software engineering, and building meaningful digital products.
 
 ### Tech Stack
 
